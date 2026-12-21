@@ -1,3 +1,4 @@
+import fs from "node:fs/promises";
 import { describe, expect, it } from "vitest";
 import { getAllPosts, getPostBySlug, getPublicPosts, getPostsByTag } from "../../lib/posts";
 
@@ -22,5 +23,12 @@ describe("content pipeline", () => {
 
     expect(posts.length).toBeGreaterThan(0);
     expect(posts.every((post) => post.tags.includes("Product Systems"))).toBe(true);
+  });
+
+  it("compiles every public post and leaves no [[placeholder]] from a template", async () => {
+    for (const post of await getPublicPosts()) {
+      expect(await fs.readFile(post.filePath, "utf8"), post.slug).not.toMatch(/\[\[[A-Z][A-Z_-]+(:|\]\])/);
+      expect(await getPostBySlug(post.slug), post.slug).not.toBeNull();
+    }
   });
 });

@@ -1,0 +1,64 @@
+---
+title: "[[TITLE: the finding, not the setup]]"
+slug: "[[SLUG]]"
+excerpt: "[[EXCERPT: one sentence with the main number]]"
+publishedAt: "[[YYYY-MM-DD]]"
+tags:
+  - Benchmarks
+  - "[[TAG]]"
+featured: false
+draft: true
+seoTitle: "[[SEO_TITLE]]"
+seoDescription: "[[SEO_DESCRIPTION]]"
+---
+
+[[HOOK: what I ran, on what, and the number that surprised me. Two or three sentences.]]
+
+[[DISCLOSURE: who or what wrote the code, and how many builds of each.]]
+
+## The result
+
+[[VERDICT: one sentence. If the ranges overlap, call it a tie.]]
+
+### Speed
+
+| Tool | Warm median | Cold median | Cold vs baseline |
+| :--- | ---: | ---: | ---: |
+| [[BASELINE]] | [[MS]] | [[MS]] | 1.0x |
+| [[TOOL]] | [[MS]] | [[MS]] | [[RATIO]] |
+
+### Footprint
+
+| Tool | Binary | Lines of code | Peak memory |
+| :--- | ---: | ---: | ---: |
+| [[TOOL]] | [[SIZE]] | [[LINES]] | [[RSS]] |
+
+## What I tested
+
+[[WORKLOAD: size, file and directory counts, disk type, why it is a hard case.]]
+
+[[RULES: what every version had to do the same way, and what was banned.]]
+
+## How I checked the answers
+
+[[CORRECTNESS: the reference tool, the edge cases, and what failed before it passed.]]
+
+## What made the difference
+
+[[CAUSE: the measurement that explains the result. Mark anything unproven as a guess.]]
+
+## What each version taught me
+
+### [[LANGUAGE]]
+
+[[LESSON: one thing it made easy, one thing it made hard, with a short code sample.]]
+
+## What this does not prove
+
+- [[LIMIT: sample size, one machine, one workload]]
+
+## Run it yourself
+
+[[REPO_LINK, or delete this section if the code is not public]]
+
+[[ENVIRONMENT: CPU, RAM, disk, filesystem, kernel, tool versions]]
